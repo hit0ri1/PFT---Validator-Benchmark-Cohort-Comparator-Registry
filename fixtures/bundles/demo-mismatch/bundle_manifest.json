@@ -1,0 +1,55 @@
+{
+  "schema_family": "pft.validator_benchmark_evidence_bundle",
+  "schema_version": "1.0",
+  "bundle_id": "demo-mismatch",
+  "created_at": "2026-04-11T01:15:00+00:00",
+  "provenance": {
+    "toolkit_name": "pft-validator-benchmark-evidence-harness",
+    "toolkit_version": "0.1.0",
+    "assembly_source": "demo_fixture",
+    "observational_only": true,
+    "mutation_actions_performed": []
+  },
+  "metadata_snapshot": {
+    "validator_manifest": {
+      "validator_id": "validator-delta",
+      "network": "postfiat-testnet",
+      "client": {
+        "name": "postfiatd",
+        "version": "3.0.0"
+      },
+      "host": {
+        "environment_fingerprint": "baremetal:staging:xrpld"
+      },
+      "config_fingerprint": "sha256:delta-config"
+    },
+    "collector_version": {
+      "collector_name": "pft-observational-rpc-scraper",
+      "collector_version": "2026.05.01",
+      "collection_method": "json_rpc"
+    },
+    "sample_window": {
+      "strategy": "fixed_count",
+      "sample_count": 3
+    }
+  },
+  "normalized_summary": {
+    "metrics": {
+      "ledger_age_seconds": {
+        "mean": 0.2
+      },
+      "consensus_converge_time_ms": {
+        "mean": 1980.0
+      },
+      "peer_count": {
+        "mean": 18.5
+      },
+      "io_latency_ms": {
+        "mean": 1.1
+      },
+      "load_factor": {
+        "mean": 1.0
+      }
+    }
+  }
+}

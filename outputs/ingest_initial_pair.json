@@ -1,0 +1,189 @@
+{
+  "schema_family": "pft.validator_benchmark_registry_snapshot",
+  "schema_version": "1.0",
+  "generated_at": "2026-04-10T16:10:45+00:00",
+  "ingest_label": "initial-pair",
+  "registry_bundle_count": 2,
+  "measures": [
+    {
+      "measure_id": "ledger_age_seconds_mean",
+      "metric_name": "ledger_age_seconds",
+      "summary_field": "mean",
+      "better_direction": "lower",
+      "label": "Ledger age",
+      "unit": "seconds"
+    },
+    {
+      "measure_id": "consensus_converge_time_ms_mean",
+      "metric_name": "consensus_converge_time_ms",
+      "summary_field": "mean",
+      "better_direction": "lower",
+      "label": "Consensus converge time",
+      "unit": "ms"
+    },
+    {
+      "measure_id": "peer_count_mean",
+      "metric_name": "peer_count",
+      "summary_field": "mean",
+      "better_direction": "higher",
+      "label": "Peer count",
+      "unit": "peers"
+    },
+    {
+      "measure_id": "io_latency_ms_mean",
+      "metric_name": "io_latency_ms",
+      "summary_field": "mean",
+      "better_direction": "lower",
+      "label": "I/O latency",
+      "unit": "ms"
+    },
+    {
+      "measure_id": "load_factor_mean",
+      "metric_name": "load_factor",
+      "summary_field": "mean",
+      "better_direction": "lower",
+      "label": "Load factor",
+      "unit": "ratio"
+    }
+  ],
+  "cohorts": [
+    {
+      "cohort_id": "cohort-842e30dbd7e6",
+      "cohort_family_key": "postfiat-testnet|postfiatd|pft-observational-rpc-scraper|json_rpc|fixed_count",
+      "anchor_bundle_id": "demo-alpha",
+      "bundle_count": 2,
+      "ranked_bundle_count": 2,
+      "membership": [
+        {
+          "bundle_id": "demo-alpha",
+          "validator_id": "validator-alpha",
+          "verdict": "comparable",
+          "reason_codes": [],
+          "cohort_rank": 1,
+          "overall_percentile_rank": 100.0,
+          "measures": {
+            "ledger_age_seconds_mean": {
+              "value": 0.0,
+              "percentile_rank": 100.0,
+              "delta_from_cohort_median": 0.0,
+              "delta_from_best": 0.0,
+              "better_direction": "lower",
+              "unit": "seconds"
+            },
+            "consensus_converge_time_ms_mean": {
+              "value": 1900.0,
+              "percentile_rank": 100.0,
+              "delta_from_cohort_median": -75.0,
+              "delta_from_best": 0.0,
+              "better_direction": "lower",
+              "unit": "ms"
+            },
+            "peer_count_mean": {
+              "value": 19.0,
+              "percentile_rank": 100.0,
+              "delta_from_cohort_median": 0.5,
+              "delta_from_best": 0.0,
+              "better_direction": "higher",
+              "unit": "peers"
+            },
+            "io_latency_ms_mean": {
+              "value": 1.0,
+              "percentile_rank": 100.0,
+              "delta_from_cohort_median": -0.1,
+              "delta_from_best": 0.0,
+              "better_direction": "lower",
+              "unit": "ms"
+            },
+            "load_factor_mean": {
+              "value": 1.0,
+              "percentile_rank": 100.0,
+              "delta_from_cohort_median": -0.025,
+              "delta_from_best": 0.0,
+              "better_direction": "lower",
+              "unit": "ratio"
+            }
+          },
+          "metadata": {
+            "bundle_id": "demo-alpha",
+            "validator_id": "validator-alpha",
+            "source_path": "fixtures\\bundles\\demo-alpha\\bundle_manifest.json",
+            "network": "postfiat-testnet",
+            "client_name": "postfiatd",
+            "client_version": "3.0.0",
+            "environment_fingerprint": "docker:testnet-light:pft.hit0ri.xyz",
+            "collector_name": "pft-observational-rpc-scraper",
+            "collector_version": "2026.04.10",
+            "collection_method": "json_rpc",
+            "sample_strategy": "fixed_count",
+            "sample_count": 3
+          }
+        },
+        {
+          "bundle_id": "demo-beta",
+          "validator_id": "validator-beta",
+          "verdict": "comparable",
+          "reason_codes": [],
+          "cohort_rank": 2,
+          "overall_percentile_rank": 20.0,
+          "measures": {
+            "ledger_age_seconds_mean": {
+              "value": 0.0,
+              "percentile_rank": 100.0,
+              "delta_from_cohort_median": 0.0,
+              "delta_from_best": 0.0,
+              "better_direction": "lower",
+              "unit": "seconds"
+            },
+            "consensus_converge_time_ms_mean": {
+              "value": 2050.0,
+              "percentile_rank": 0.0,
+              "delta_from_cohort_median": 75.0,
+              "delta_from_best": 150.0,
+              "better_direction": "lower",
+              "unit": "ms"
+            },
+            "peer_count_mean": {
+              "value": 18.0,
+              "percentile_rank": 0.0,
+              "delta_from_cohort_median": -0.5,
+              "delta_from_best": -1.0,
+              "better_direction": "higher",
+              "unit": "peers"
+            },
+            "io_latency_ms_mean": {
+              "value": 1.2,
+              "percentile_rank": 0.0,
+              "delta_from_cohort_median": 0.1,
+              "delta_from_best": 0.2,
+              "better_direction": "lower",
+              "unit": "ms"
+            },
+            "load_factor_mean": {
+              "value": 1.05,
+              "percentile_rank": 0.0,
+              "delta_from_cohort_median": 0.025,
+              "delta_from_best": 0.05,
+              "better_direction": "lower",
+              "unit": "ratio"
+            }
+          },
+          "metadata": {
+            "bundle_id": "demo-beta",
+            "validator_id": "validator-beta",
+            "source_path": "fixtures\\bundles\\demo-beta\\bundle_manifest.json",
+            "network": "postfiat-testnet",
+            "client_name": "postfiatd",
+            "client_version": "3.0.0",
+            "environment_fingerprint": "docker:testnet-light:pft.hit0ri.xyz",
+            "collector_name": "pft-observational-rpc-scraper",
+            "collector_version": "2026.04.10",
+            "collection_method": "json_rpc",
+            "sample_strategy": "fixed_count",
+            "sample_count": 3
+          }
+        }
+      ]
+    }
+  ],
+  "excluded_bundles": []
+}
